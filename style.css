@@ -1,0 +1,17 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+    background-color: antiquewhite;
+}
+.hed{
+background-color: rgb(60, 255, 0);
+font-size: 20px;
+}
+.navbar{
+    background-color: rgb(13, 14, 14);
+    text-align: left;
+    font-size: 20px;
+    
+}
+
