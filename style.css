@@ -1,17 +1,179 @@
-*{
-    margin: 0%;
-    padding: 0%;
-    text-align: center;
-    background-color: antiquewhite;
-}
-.hed{
-background-color: rgb(60, 255, 0);
-font-size: 20px;
-}
-.navbar{
-    background-color: rgb(13, 14, 14);
-    text-align: left;
-    font-size: 20px;
-    
+/* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
+body {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #2c3e50;
+    padding: 15px 30px;
+}
+
+.hed {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #f1c40f;
+}
+
+.navbar input {
+    margin-left: auto;
+    padding: 7px 12px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* ================= WELCOME ================= */
+.wel {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.wel h1 {
+    font-size: 38px;
+}
+
+.wel p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #666;
+}
+
+/* ================= BOOKS ================= */
+.books {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 books per row */
+    gap: 30px;
+    padding: 40px;
+}
+
+.book-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.book-card h4 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.book-card h5 {
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.book-card button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.book-card button:hover {
+    background-color: #2980b9;
+}
+
+/* ================= CONTACT ================= */
+.contactpage {
+    max-width: 500px;
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contactpage h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contactpage label {
+    display: block;
+    margin-top: 15px;
+}
+
+.contactpage input,
+.contactpage textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.contactpage textarea {
+    height: 90px;
+    resize: none;
+}
+
+.contactpage button {
+    width: 100%;
+    margin-top: 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .books {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .books {
+        grid-template-columns: 1fr;
+    }
+}
